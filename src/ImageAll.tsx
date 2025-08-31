@@ -1,0 +1,17 @@
+export default{
+enfant:require('./../assets/enfant.jpg'),
+lien2:('https://cdn0.mariages.net/article-real-wedding/251/3_2/1280/jpg/4186899.webp'),
+lien3:require('./../assets/Image3.jpg'),
+lien4:require('./../assets/Image4.jpg'),
+lien5:require('./../assets/Image5.jpg'),
+lien6: require('./../assets/Image6.jpg'),
+lien7:require('./../assets/sourit.jpg'),
+lien8:require('./../assets/Hugor.jpg'),
+lien9:require('./../assets/Fres.jpg'),
+lien10:require("./../assets/Mer.jpg"),
+lien11:require("./../assets/YM.jpg"),
+lien12:require("./../assets/Ashl.jpg"),
+lien13:require('./../assets/Diana.jpg'),
+lien14: require("./../assets/paris.jpg"),
+lien15:require('./../assets/yan.jpg'),
+}
